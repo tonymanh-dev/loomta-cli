@@ -1,0 +1,21 @@
+{
+  "name": "loomta",
+  "version": "0.1.1",
+  "description": "TikTok-first social scheduling CLI for AI agents — schedule and publish TikTok posts (video or photo slideshows), generate captions, and manage media. JSON in, JSON out.",
+  "author": {
+    "name": "Loomta",
+    "url": "https://loomta.com"
+  },
+  "homepage": "https://loomta.com",
+  "repository": "https://github.com/tonymanh-dev/loomta-cli",
+  "license": "MIT",
+  "skills": ["./"],
+  "keywords": [
+    "loomta",
+    "tiktok",
+    "social-media",
+    "scheduling",
+    "automation",
+    "ai-agent"
+  ]
+}

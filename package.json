@@ -1,0 +1,54 @@
+{
+  "name": "@loomta/cli",
+  "version": "0.1.1",
+  "description": "Loomta CLI — the cheapest way to grow your app on TikTok. Schedule and publish TikTok posts (video + photo slideshows), generate captions, and manage media from the command line or an AI agent.",
+  "keywords": [
+    "loomta",
+    "tiktok",
+    "social-media",
+    "scheduling",
+    "automation",
+    "ai-agent",
+    "cli"
+  ],
+  "homepage": "https://loomta.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonymanh-dev/loomta-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tonymanh-dev/loomta-cli/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "loomta": "dist/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    ".claude-plugin"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}

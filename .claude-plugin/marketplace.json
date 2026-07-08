@@ -1,0 +1,20 @@
+{
+  "name": "loomta-cli",
+  "owner": {
+    "name": "Loomta",
+    "url": "https://loomta.com"
+  },
+  "metadata": {
+    "description": "Loomta TikTok scheduling skill — publish and schedule TikTok posts from an AI agent",
+    "version": "0.1.1"
+  },
+  "plugins": [
+    {
+      "name": "loomta",
+      "description": "TikTok-first social scheduling CLI for AI agents — schedule and publish TikTok posts (video or photo slideshows), generate captions, and manage media.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
